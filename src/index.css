@@ -1,0 +1,36 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #0B1F3A;
+  --navy-mid: #122844;
+  --navy-light: #1A3558;
+  --teal: #00C9A7;
+  --teal-dim: #00A389;
+  --amber: #F5A623;
+  --red: #E84B4B;
+  --white: #F4F8FF;
+  --muted: #7A99B8;
+  --card: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  background: var(--navy);
+  color: var(--white);
+  font-family: 'Outfit', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button {
+  cursor: pointer;
+  font-family: 'Outfit', sans-serif;
+}
+
+input, textarea {
+  font-family: 'Outfit', sans-serif;
+}

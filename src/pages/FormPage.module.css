@@ -1,0 +1,42 @@
+.wrap { padding: 40px 48px; max-width: 900px; margin: 0 auto; }
+
+.header { margin-bottom: 32px; }
+.header h2 { font-family: 'DM Serif Display', serif; font-size: 36px; margin-bottom: 8px; }
+.header p { color: var(--muted); font-size: 14px; }
+
+.form { background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: 20px; padding: 36px; margin-bottom: 24px; }
+
+.formHeader { text-align: center; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 28px; }
+.formHeader h3 { font-family: 'DM Serif Display', serif; font-size: 22px; margin-bottom: 4px; }
+.formHeader p { color: var(--muted); font-size: 12px; font-family: 'DM Mono', monospace; }
+
+.section { margin-bottom: 28px; }
+
+.sectionTitle { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--teal); font-family: 'DM Mono', monospace; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid rgba(0,201,167,0.15); }
+
+.fieldGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.fieldWrap { display: flex; flex-direction: column; gap: 6px; }
+
+.fieldWrap label { font-size: 11px; color: var(--muted); font-family: 'DM Mono', monospace; font-weight: 500; }
+
+.aiBadge { font-size: 9px; background: rgba(0,201,167,0.15); color: var(--teal); border-radius: 4px; padding: 1px 6px; margin-left: 6px; font-family: 'DM Mono', monospace; font-weight: 600; letter-spacing: 0.5px; }
+
+.reviewBadge { font-size: 9px; background: rgba(245,166,35,0.15); color: var(--amber); border-radius: 4px; padding: 1px 6px; margin-left: 6px; font-family: 'DM Mono', monospace; font-weight: 600; letter-spacing: 0.5px; }
+
+.input { background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; font-size: 13px; color: var(--white); outline: none; transition: border-color 0.2s; width: 100%; }
+.input:focus { border-color: var(--teal); }
+.aiFilled { border-color: rgba(0,201,167,0.3); background: rgba(0,201,167,0.04); }
+.needsReview { border-color: rgba(245,166,35,0.4); background: rgba(245,166,35,0.05); color: var(--amber); }
+
+.actions { display: flex; gap: 14px; justify-content: flex-end; flex-wrap: wrap; }
+.btnPrimary { background: var(--teal); color: var(--navy); border: none; border-radius: 12px; padding: 14px 28px; font-size: 14px; font-weight: 700; transition: all 0.2s; }
+.btnPrimary:hover { background: var(--teal-dim); transform: translateY(-1px); }
+.btnSecondary { background: transparent; color: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 14px 28px; font-size: 14px; transition: all 0.2s; }
+.btnSecondary:hover { border-color: var(--white); }
+
+@media (max-width: 700px) {
+  .wrap { padding: 24px 20px; }
+  .fieldGrid { grid-template-columns: 1fr; }
+  .form { padding: 20px; }
+}
